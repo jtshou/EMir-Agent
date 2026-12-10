@@ -13,4 +13,3 @@ The code and pretrained models are being prepared for release. This repository w
 **EMir-Agent: An Agent System for EM Image Restoration**  
 AAAI-27 Main Technical Track
 
-Paper and discussion: <https://openreview.net/forum?id=sJZ11EFncb>
